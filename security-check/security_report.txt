@@ -1,0 +1,27 @@
+===== SECURITY AUDIT REPORT =====
+Date: Tue Feb 24 04:50:14 AM EST 2026
+
+Failed Login Attempts:
+
+Users with Sudo Privileges:
+sudo:x:27:kali
+
+Firewall Status:
+
+Open Ports:
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:Port
+tcp   LISTEN 0      511                *:80              *:*   
+
+World Writable Files (Security Risk):
+/tmp/.dotnet/shm/session212847/PSReadLineHistoryFile_1099414094
+/tmp/.dotnet/shm/session115394/PSReadLineHistoryFile_1099414094
+/tmp/.dotnet/shm/session97504/PSReadLineHistoryFile_1099414094
+/tmp/.dotnet/shm/session88885/PSReadLineHistoryFile_1099414094
+/tmp/.dotnet/shm/session88026/PSReadLineHistoryFile_1099414094
+/tmp/.dotnet/shm/session14755/PSReadLineHistoryFile_1099414094
+/tmp/.dotnet/shm/session14460/PSReadLineHistoryFile_1099414094
+/tmp/.dotnet/shm/session1540/PSReadLineHistoryFile_1099414094
+/sys/kernel/security/apparmor/.remove
+/sys/kernel/security/apparmor/.replace
+
+=================================

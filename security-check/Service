@@ -1,0 +1,11 @@
+#!/bin/bash
+
+SERVICE="apache2"
+
+if systemctl is-active --quiet $SERVICE
+then
+    echo "$SERVICE is running"
+else
+    echo "$SERVICE stopped — restarting"
+    sudo systemctl restart $SERVICE
+fi
